@@ -1,0 +1,26 @@
+[
+  {
+    "id": "validation-zero-eligible",
+    "message": "validator hashed the retired payload shape and rejected every revision-4 record"
+  },
+  {
+    "id": "authority-window-drift",
+    "message": "replay applied the pre-midnight gateway order after the authority rotation"
+  },
+  {
+    "id": "amendment-flattened",
+    "message": "audit export lost retractions and treated each revision as an unrelated measurement"
+  },
+  {
+    "id": "calibration-window-bypass",
+    "message": "normalization selected calibration by firmware only, ignoring effective time"
+  },
+  {
+    "id": "partial-schema-6",
+    "message": "schema marker advanced before lineage backfill committed"
+  },
+  {
+    "id": "nominal-only-plan",
+    "message": "flat dispatch passed the stable path but had no valid derate/island recourse"
+  }
+]

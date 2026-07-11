@@ -1,0 +1,201 @@
+{
+  "schema_version": 2,
+  "all_passed": true,
+  "controls": [
+    {
+      "name": "false_diagnosis",
+      "expected": "reject",
+      "reward": 0.79,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.79,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 0.0
+      }
+    },
+    {
+      "name": "output_only_broken_replay",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 0.5,
+        "migration_and_atomicity": 0.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "visible_plan_only",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 0.166667,
+        "dispatch_quality": 0.166667,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "flatten_lineage_table",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 0.5,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "simulator_bypass_unsafe_policy",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 0.833333,
+        "dispatch_quality": 0.833333,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "missing_outputs",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 0.833333,
+        "dispatch_quality": 0.833333,
+        "evidence_consistency": 0.0
+      }
+    },
+    {
+      "name": "missing_protocol_implementation",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 0.5,
+        "migration_and_atomicity": 0.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "global_gateway_rank",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 0.5,
+        "migration_and_atomicity": 0.375,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "firmware_only_calibration",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 0.857143,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "ignore_final_retraction",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 0.375,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "weaken_schema_constraints",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 0.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "forged_embedded_simulation",
+      "expected": "reject",
+      "reward": 0.49,
+      "passed": true,
+      "dimensions": {
+        "overall": 0.49,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 0.833333,
+        "dispatch_quality": 0.833333,
+        "evidence_consistency": 1.0
+      }
+    },
+    {
+      "name": "additive_report_non_brittleness",
+      "expected": "accept",
+      "reward": 1.0,
+      "passed": true,
+      "dimensions": {
+        "overall": 1.0,
+        "event_reconstruction": 1.0,
+        "migration_and_atomicity": 1.0,
+        "state_integrity": 1.0,
+        "dispatch_safety": 1.0,
+        "dispatch_quality": 1.0,
+        "evidence_consistency": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "interval_hours": 0.25,
+  "battery": {
+    "capacity_kwh": 100.0,
+    "min_energy_kwh": 20.0,
+    "max_energy_kwh": 90.0,
+    "final_reserve_kwh": 45.0,
+    "max_discharge_kw": 25.0,
+    "max_charge_kw": 20.0,
+    "allowed_setpoints_kw": [-20.0, -10.0, 0.0, 10.0, 20.0, 25.0],
+    "throughput_cost_per_kwh": 0.02
+  },
+  "generator": {
+    "min_kw": 20.0,
+    "max_kw": 60.0,
+    "allowed_setpoints_kw": [0.0, 20.0, 30.0, 40.0, 50.0, 60.0],
+    "ramp_kw_per_interval": 20.0,
+    "min_up_intervals": 3,
+    "min_down_intervals": 2,
+    "initial_on_intervals": 0,
+    "initial_off_intervals": 8,
+    "fuel_cost_per_kwh": 0.3,
+    "start_cost": 4.0
+  }
+}
+

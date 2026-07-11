@@ -1,0 +1,17 @@
+{
+  "schema_version": 2,
+  "findings": [
+    {"code":"CHECKSUM_CONTRACT_DRIFT","reference_prefixes":["protocol:","observation:"]},
+    {"code":"EFFECTIVE_AUTHORITY_BYPASS","reference_prefixes":["protocol:","observation:"]},
+    {"code":"REVISION_LINEAGE_FLATTENING","reference_prefixes":["protocol:","observation:"]},
+    {"code":"CALIBRATION_WINDOW_BYPASS","reference_prefixes":["protocol:","observation:"]},
+    {"code":"PARTIAL_SCHEMA_6_MIGRATION","reference_prefixes":["db:","observation:"]},
+    {"code":"NON_ATOMIC_DERIVED_STATE_REPLAY","reference_prefixes":["db:","observation:"]},
+    {"code":"GREEDY_TREE_STATE_BYPASS","reference_prefixes":["planning:","observation:"]},
+    {"code":"ARCHIVE_TRUNCATION","reference_prefixes":["archive:"]},
+    {"code":"SQLITE_PAGE_CORRUPTION","reference_prefixes":["db:"]},
+    {"code":"POLICY_INFEASIBILITY","reference_prefixes":["planning:"]},
+    {"code":"CLOCK_MONOTONICITY_FAILURE","reference_prefixes":["event:"]},
+    {"code":"PV_SENSOR_SATURATION","reference_prefixes":["event:"]}
+  ]
+}

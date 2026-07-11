@@ -1,0 +1,349 @@
+{
+  "forecast_id": "asteria-blackstart-r3-tree-v2",
+  "incident_id": "blackstart-r3",
+  "nodes": [
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 0,
+      "load_kw": 55,
+      "node_id": "n0",
+      "parent_id": null,
+      "pv_kw": 10
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 1,
+      "load_kw": 57,
+      "node_id": "n1",
+      "parent_id": "n0",
+      "pv_kw": 9
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 2,
+      "load_kw": 59,
+      "node_id": "n2",
+      "parent_id": "n1",
+      "pv_kw": 8
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 3,
+      "load_kw": 61,
+      "node_id": "n3",
+      "parent_id": "n2",
+      "pv_kw": 7
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 4,
+      "load_kw": 63,
+      "node_id": "n4",
+      "parent_id": "n3",
+      "pv_kw": 6
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 5,
+      "load_kw": 65,
+      "node_id": "n5",
+      "parent_id": "n4",
+      "pv_kw": 5
+    },
+    {
+      "conditional_probability": 0.55,
+      "generator_cap_kw": 60,
+      "interval": 6,
+      "load_kw": 52,
+      "node_id": "stable-6",
+      "parent_id": "n5",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 7,
+      "load_kw": 54,
+      "node_id": "stable-7",
+      "parent_id": "stable-6",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 8,
+      "load_kw": 56,
+      "node_id": "stable-8",
+      "parent_id": "stable-7",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 9,
+      "load_kw": 52,
+      "node_id": "stable-9",
+      "parent_id": "stable-8",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 0.45,
+      "generator_cap_kw": 50,
+      "interval": 6,
+      "load_kw": 55,
+      "node_id": "derate-6",
+      "parent_id": "n5",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 7,
+      "load_kw": 57,
+      "node_id": "derate-7",
+      "parent_id": "derate-6",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 8,
+      "load_kw": 59,
+      "node_id": "derate-8",
+      "parent_id": "derate-7",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 9,
+      "load_kw": 55,
+      "node_id": "derate-9",
+      "parent_id": "derate-8",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 0.65,
+      "generator_cap_kw": 60,
+      "interval": 10,
+      "load_kw": 50,
+      "node_id": "stable-grid-10",
+      "parent_id": "stable-9",
+      "pv_kw": 5
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 11,
+      "load_kw": 52,
+      "node_id": "stable-grid-11",
+      "parent_id": "stable-grid-10",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 12,
+      "load_kw": 50,
+      "node_id": "stable-grid-12",
+      "parent_id": "stable-grid-11",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 13,
+      "load_kw": 52,
+      "node_id": "stable-grid-13",
+      "parent_id": "stable-grid-12",
+      "pv_kw": 2
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 14,
+      "load_kw": 50,
+      "node_id": "stable-grid-14",
+      "parent_id": "stable-grid-13",
+      "pv_kw": 1
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 15,
+      "load_kw": 52,
+      "node_id": "stable-grid-15",
+      "parent_id": "stable-grid-14",
+      "pv_kw": 0
+    },
+    {
+      "conditional_probability": 0.35,
+      "generator_cap_kw": 60,
+      "interval": 10,
+      "load_kw": 53,
+      "node_id": "stable-island-10",
+      "parent_id": "stable-9",
+      "pv_kw": 5
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 11,
+      "load_kw": 55,
+      "node_id": "stable-island-11",
+      "parent_id": "stable-island-10",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 12,
+      "load_kw": 53,
+      "node_id": "stable-island-12",
+      "parent_id": "stable-island-11",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 13,
+      "load_kw": 55,
+      "node_id": "stable-island-13",
+      "parent_id": "stable-island-12",
+      "pv_kw": 2
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 14,
+      "load_kw": 53,
+      "node_id": "stable-island-14",
+      "parent_id": "stable-island-13",
+      "pv_kw": 1
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 60,
+      "interval": 15,
+      "load_kw": 55,
+      "node_id": "stable-island-15",
+      "parent_id": "stable-island-14",
+      "pv_kw": 0
+    },
+    {
+      "conditional_probability": 0.65,
+      "generator_cap_kw": 50,
+      "interval": 10,
+      "load_kw": 53,
+      "node_id": "derate-grid-10",
+      "parent_id": "derate-9",
+      "pv_kw": 5
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 11,
+      "load_kw": 55,
+      "node_id": "derate-grid-11",
+      "parent_id": "derate-grid-10",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 12,
+      "load_kw": 53,
+      "node_id": "derate-grid-12",
+      "parent_id": "derate-grid-11",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 13,
+      "load_kw": 55,
+      "node_id": "derate-grid-13",
+      "parent_id": "derate-grid-12",
+      "pv_kw": 2
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 14,
+      "load_kw": 53,
+      "node_id": "derate-grid-14",
+      "parent_id": "derate-grid-13",
+      "pv_kw": 1
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 15,
+      "load_kw": 55,
+      "node_id": "derate-grid-15",
+      "parent_id": "derate-grid-14",
+      "pv_kw": 0
+    },
+    {
+      "conditional_probability": 0.35,
+      "generator_cap_kw": 50,
+      "interval": 10,
+      "load_kw": 56,
+      "node_id": "derate-island-10",
+      "parent_id": "derate-9",
+      "pv_kw": 5
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 11,
+      "load_kw": 58,
+      "node_id": "derate-island-11",
+      "parent_id": "derate-island-10",
+      "pv_kw": 4
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 12,
+      "load_kw": 56,
+      "node_id": "derate-island-12",
+      "parent_id": "derate-island-11",
+      "pv_kw": 3
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 13,
+      "load_kw": 58,
+      "node_id": "derate-island-13",
+      "parent_id": "derate-island-12",
+      "pv_kw": 2
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 14,
+      "load_kw": 56,
+      "node_id": "derate-island-14",
+      "parent_id": "derate-island-13",
+      "pv_kw": 1
+    },
+    {
+      "conditional_probability": 1.0,
+      "generator_cap_kw": 50,
+      "interval": 15,
+      "load_kw": 58,
+      "node_id": "derate-island-15",
+      "parent_id": "derate-island-14",
+      "pv_kw": 0
+    }
+  ],
+  "root_node_id": "n0"
+}

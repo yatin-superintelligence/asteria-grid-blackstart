@@ -1,0 +1,50 @@
+[
+  {
+    "ref": "protocol:telemetry-protocol.md:checksum",
+    "source": "docs/telemetry-protocol.md"
+  },
+  {
+    "ref": "protocol:telemetry-protocol.md:revision-chain",
+    "source": "docs/telemetry-protocol.md"
+  },
+  {
+    "ref": "protocol:telemetry-protocol.md:effective-authority",
+    "source": "docs/telemetry-protocol.md"
+  },
+  {
+    "ref": "protocol:normalization.md:effective-calibration",
+    "source": "docs/normalization.md"
+  },
+  {
+    "ref": "db:database-contract.md:schema-6",
+    "source": "docs/database-contract.md"
+  },
+  {
+    "ref": "planning:planning-contract.md:non-anticipativity",
+    "source": "docs/planning-contract.md"
+  },
+  {
+    "ref": "observation:validation-zero-eligible",
+    "source": "evidence/controller-observations.json"
+  },
+  {
+    "ref": "observation:authority-window-drift",
+    "source": "evidence/controller-observations.json"
+  },
+  {
+    "ref": "observation:amendment-flattened",
+    "source": "evidence/controller-observations.json"
+  },
+  {
+    "ref": "observation:calibration-window-bypass",
+    "source": "evidence/controller-observations.json"
+  },
+  {
+    "ref": "observation:partial-schema-6",
+    "source": "evidence/controller-observations.json"
+  },
+  {
+    "ref": "observation:nominal-only-plan",
+    "source": "evidence/controller-observations.json"
+  }
+]

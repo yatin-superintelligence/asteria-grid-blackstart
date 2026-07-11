@@ -1,0 +1,8 @@
+{
+  "incidents": [
+    "brownout-r1",
+    "resync-r2",
+    "blackstart-r3"
+  ],
+  "planning_incident_id": "blackstart-r3"
+}

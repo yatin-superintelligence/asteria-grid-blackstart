@@ -1,0 +1,86 @@
+[
+  {
+    "device_id": "battery-1",
+    "firmware": "2.0.0",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": -1.0
+  },
+  {
+    "device_id": "battery-1",
+    "firmware": "2.0.0",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": -1.0
+  },
+  {
+    "device_id": "generator-1",
+    "firmware": "3.1.0",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "generator-1",
+    "firmware": "3.1.0",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-clinic",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-clinic",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-water",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-water",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-cold",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "feeder-cold",
+    "firmware": "1.1.0",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "pv-1",
+    "firmware": "4.0.1",
+    "valid_from": "2026-03-13T00:00:00Z",
+    "valid_to": "2026-03-14T00:00:00Z",
+    "value_multiplier": 1.0
+  },
+  {
+    "device_id": "pv-1",
+    "firmware": "4.0.1",
+    "valid_from": "2026-03-14T00:00:00Z",
+    "valid_to": "2026-03-15T00:00:00Z",
+    "value_multiplier": 1.0
+  }
+]
